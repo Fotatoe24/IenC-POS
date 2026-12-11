@@ -1,0 +1,32 @@
+# ---- Visual Studio ----
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ---- Build output ----
+obj/
+Setup/Debug/
+Setup/Release/
+**/bin/Release/
+
+# bin/Debug holds build output AND the data the app reads at runtime
+# (Application.StartupPath). Ignore the build output, keep the data folders.
+**/bin/Debug/*
+!**/bin/Debug/database/
+!**/bin/Debug/images/
+!**/bin/Debug/stockpic/
+!**/bin/Debug/reports/
+!**/bin/Debug/archive/
+!**/bin/Debug/cristalreport/
+!**/bin/Debug/*.rpt
+
+# ---- Access database lock file ----
+*.ldb
+*.laccdb
+
+# ---- Misc ----
+Thumbs.db
+Desktop.ini
+*.log
