@@ -1,0 +1,657 @@
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\bin\Debug\userform.exe.config
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.xml
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\bin\Debug\userform.exe
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\bin\Debug\userform.pdb
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\bin\Debug\userform.xml
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.exe
+C:\Users\CC3059\Documents\Visual Studio 2015\Projects\userform\userform\obj\Debug\userform.pdb
+D:\phillip\userform\userform\bin\Debug\userform.exe.config
+D:\phillip\userform\userform\obj\Debug\userform.exe
+D:\phillip\userform\userform\obj\Debug\userform.xml
+D:\phillip\userform\userform\obj\Debug\userform.pdb
+D:\phillip\userform\userform\bin\Debug\userform.exe
+D:\phillip\userform\userform\bin\Debug\userform.pdb
+D:\phillip\userform\userform\bin\Debug\userform.xml
+D:\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+D:\phillip\userform\userform\obj\Debug\userform.Form1.resources
+D:\phillip\userform\userform\obj\Debug\userform.Resources.resources
+D:\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+E:\phillip\userform\userform\bin\Debug\userform.exe.config
+E:\phillip\userform\userform\obj\Debug\userform.exe
+E:\phillip\userform\userform\obj\Debug\userform.xml
+E:\phillip\userform\userform\obj\Debug\userform.pdb
+E:\phillip\userform\userform\bin\Debug\userform.exe
+E:\phillip\userform\userform\bin\Debug\userform.pdb
+E:\phillip\userform\userform\bin\Debug\userform.xml
+E:\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+E:\phillip\userform\userform\obj\Debug\userform.Form1.resources
+E:\phillip\userform\userform\obj\Debug\userform.Resources.resources
+E:\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\James\Desktop\practicedb2\userform\userform\bin\Debug\userform.exe.config
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.exe
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.xml
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.pdb
+C:\Users\James\Desktop\practicedb2\userform\userform\bin\Debug\userform.exe
+C:\Users\James\Desktop\practicedb2\userform\userform\bin\Debug\userform.pdb
+C:\Users\James\Desktop\practicedb2\userform\userform\bin\Debug\userform.xml
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\James\Desktop\practicedb2\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\user\Desktop\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\user\Desktop\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\user\Desktop\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\user\Desktop\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+D:\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+D:\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+D:\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+D:\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\johnluis abejero\Desktop\ANGELICA AQUINO\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+D:\phillipold\phillip\phillip\userform\userform\bin\Debug\userform.exe.config
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.exe
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.xml
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.pdb
+D:\phillipold\phillip\phillip\userform\userform\bin\Debug\userform.exe
+D:\phillipold\phillip\phillip\userform\userform\bin\Debug\userform.pdb
+D:\phillipold\phillip\phillip\userform\userform\bin\Debug\userform.xml
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.Form1.resources
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.Resources.resources
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+D:\phillipold\phillip\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+D:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.exe.config
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.exe
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.xml
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.pdb
+D:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.exe
+D:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.pdb
+D:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.xml
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Form1.resources
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Resources.resources
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+E:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.exe.config
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.exe
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.xml
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.pdb
+E:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.exe
+E:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.pdb
+E:\phillip\philliplatest\phillip\userform\userform\bin\Debug\userform.xml
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Form1.resources
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Resources.resources
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+D:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+E:\phillip\philliplatest\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.exe.config
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.exe
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.xml
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.pdb
+D:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.exe
+D:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.pdb
+D:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.xml
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Form1.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Resources.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+D:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+E:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.exe.config
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.exe
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.xml
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.pdb
+E:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.exe
+E:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.pdb
+E:\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.xml
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Form1.resources
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Resources.resources
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+E:\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep08\phillip\userform\userform\obj\Debug\userform.Report.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -sep30\phillip\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userformmain\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct4\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\canva files\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Crystalrpt_Form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrptTransaction.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrptTransaction.vb
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrptUser.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrptUser.vb
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrptReceipt.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\Crptstocks.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\CrptReceipt.vb
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\bin\Debug\Crptstocks.vb
+C:\Users\Louis\Documents\phillip\philliplatest -oct10\phillip\userform\userform\obj\Debug\userform.Receipform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrptTransaction.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\Crptstocks.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrptUser.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrptTransaction.vb
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\Crptstocks.vb
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrptUser.vb
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrptReceipt.rpt
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrptReceipt.vb
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Crystalrpt_Form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Receipform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\phillip\philliplatest -nov8\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrptReceipt.rpt
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrptTransaction.rpt
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\Crptstocks.rpt
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrptUser.rpt
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrptReceipt.vb
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrptTransaction.vb
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\Crptstocks.vb
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrptUser.vb
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Crystalrpt_Form.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Receipform.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Desktop\philliplatest -nov8\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrptReceipt.rpt
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrptTransaction.rpt
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\Crptstocks.rpt
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrptUser.rpt
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrptReceipt.vb
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrptTransaction.vb
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\Crptstocks.vb
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrptUser.vb
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Crystalrpt_Form.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Receipform.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Recovery.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Desktop\I en C kitchenware\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Crystalrpt_Form.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Receipform.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Activitylog.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrptReceipt.rpt
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrptTransaction.rpt
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\Crptstocks.rpt
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrptReceipt.vb
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrptTransaction.vb
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\Crptstocks.vb
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrptUser.rpt
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrptUser.vb
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\webdev\I en C kitchenware\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\userform.exe.config
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.vbproj.ResolveComReference.cache
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.exe
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.xml
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.pdb
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrptReceipt.rpt
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrptTransaction.rpt
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\Crptstocks.rpt
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrptUser.rpt
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrptReceipt.vb
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrptTransaction.vb
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\Crptstocks.vb
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrptUser.vb
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\userform.exe
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\userform.pdb
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\userform.xml
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\FlashControlV71.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\bin\Debug\stdole.dll
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.vbprojResolveAssemblyReference.cache
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.cashier_form.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Crystalrpt_Form.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.log_in_form.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Receipform.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Activitylog.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Report_form.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Selectionform.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Form1.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Resources.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.Stock_form.resources
+C:\Users\Louis\Documents\CSE\POS FINAL OUTPUT\I en C kitchenware\userform\userform\obj\Debug\userform.vbproj.GenerateResource.Cache

@@ -1,0 +1,64 @@
+USERS CREDENTIAL
+
+userID	        username	password	position	privilege
+LPF-00001	phillip	        phillip         ceo	        Admin
+LPF-00002	krizia   	isha	        manager 	Admin
+LPF-00003	angelica	ange	        manager         Admin
+LPF-00004	yuro daisy	kai	        manager 	Admin
+LPF-00005	chuchay	        chay	        manager 	Admin
+LPF-00006	Julie	        julie	        Cashier 	User
+LPF-00007	Vinzxxx	        dudoy	        Stockman	User
+LPF-00008	King arjay	king	        Stockman	User
+LPF-00009	Ralph	        bapbap	        Stockman	User
+LPF-00010	frederick	rickrick	Stockman	User
+LPF-00011	Hazel kaye	ube	        Cashier 	User
+LPF-00012	Alyssa	        paradise	Cashier 	User
+LPF-00013	Clarence	cla	        Stockman	User
+LPF-00014	Yllan	        nally	        manager		Admin
+LPF-00015	Nics	        nics	        Cashier	        User
+LPF-00016	Thalia		talya		Cashier		User
+LPF-00017	Dave		dave		Supervisor	Admin
+LPF-00018	dio		dio		supervisor	Admin
+LPF-00019	joshua		josh		supervisor	Admin
+LPF-00020	Mikhael	        tan	        supervisor	Admin
+LPF-00021	paul	        paul	        stockman	Admin
+LPF-00022	earl	        domingo	        Stockman	User
+LPF-00023	Mark	        licud	        Stockman	User
+LPF-00024	justin	        justin	        Stockman	User
+LPF-00025	Peter	        pete	        Stockman	User
+LPF-00026	Clear	        clear	        Supervisor 	Admin
+
+
+
+SHORTCUT KEYS USER AND STOCKS 
+File
+New User  	Ctrl+N
+Save		Ctrl+S
+Edit	 	Ctrl+E
+Search          Ctrl+F
+Delete          Ctrl+Del
+Cancel	        Alt+x
+Print
+Microsoft Excel	Alt+E
+Crystal Reports	Alt+C
+Exit		Alt+F4
+
+NAVIGATION
+To top	 	Ctrl+up
+Next	 	Ctrl+right
+Previous 	Ctrl+left
+To bottom 	Ctrl+down
+
+Cashier
+Microsoft Excel	Alt+E
+Crystal Reports	Alt+C
+
+kEYCODES CASHIER
+log out 		stock id+Esc
+Pay/Trans 		stock id+numLock		
+Deduct Quantity 	stock id + F1
+Void Selected		stock id + delete
+Void All		Quantity+Esc
+cancel payment/trans 	amount+numLock
+
+FAILSAFE 	Shift+F12
